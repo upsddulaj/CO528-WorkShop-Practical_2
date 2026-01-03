@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<api context="research-groups/v1/vision/" name="ResearchGroup-Vision" xmlns="http://ws.apache.org/ns/synapse">
+<api name="ResearchGroup-Vision" context="/research-groups/v1/vision/" xmlns="http://ws.apache.org/ns/synapse">
     <resource methods="GET" uri-template="/">
         <inSequence>
             <call>
